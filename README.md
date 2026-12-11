@@ -51,6 +51,7 @@ In the final module I applied machine learning to text, one of the most common t
 - **Communication:** explaining technical results in plain language for non-technical audiences<br>
 - **Persistence and debugging:** working through errors, version issues, and unexpected results until the code ran correctly<br>
 <br>
+
 ## How These Projects Prepare Me for Real-World ML Tasks<br>
 
 These projects closely follow the workflow used by data scientists and ML engineers in industry. Real projects rarely start with clean data and a clear question. They start with a business need, such as reducing customer churn, detecting fraud, forecasting demand, or understanding customer feedback, and the data is usually incomplete and messy. Practicing the full process, from exploration to final evaluation, has prepared me to handle that kind of uncertainty.<br>
