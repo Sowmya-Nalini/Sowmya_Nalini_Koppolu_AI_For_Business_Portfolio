@@ -64,6 +64,7 @@ The course also prepared me for the direction AI is moving in business. Neural n
 <br>
 Finally, building this portfolio has given me concrete evidence of my skills. Each project shows that I can take a dataset, apply an appropriate ML technique, evaluate it properly, and explain the results. These are the skills employers look for in roles such as data analyst, business analyst, ML engineer, and AI specialist. I am confident that this foundation will let me keep learning new tools and contribute to data-driven decision-making in my future career.<br>
 **How these projects prepare me for real-world ML tasks:**<br>
+
 These projects mirror the steps of real machine learning work: understanding the business goal, preparing messy data, comparing several models, tuning the best one, and explaining the results clearly. I now know how to choose evaluation metrics that fit the business cost of mistakes, how to avoid overfitting, and how to document my work in reproducible notebooks. Together, these skills prepare me to contribute to data-driven projects and to communicate model results to both technical and non-technical stakeholders.<br>
 
 ## AI Statement<br>
