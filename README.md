@@ -43,6 +43,7 @@ In the final module I applied machine learning to text, one of the most common t
 - **Natural language processing:** preparing and vectorizing text data and building models that learn from language<br>
 - **Data visualization:** creating histograms, scatter plots, heatmaps, confusion matrix plots, decision tree diagrams, ROC curves, and training-history charts with Matplotlib and Seaborn<br>
 <br>
+
 **Professional skills:**<br>
 - **Problem framing:** turning a business question into a clear ML task with a measurable goal<br>
 - **Critical thinking:** questioning results, checking for data leakage, and not trusting a single metric<br>
