@@ -51,7 +51,8 @@ In the final module I applied machine learning to text, one of the most common t
 - **Communication:** explaining technical results in plain language for non-technical audiences<br>
 - **Persistence and debugging:** working through errors, version issues, and unexpected results until the code ran correctly<br>
 <br>
-### How These Projects Prepare Me for Real-World ML Tasks<br>
+## How These Projects Prepare Me for Real-World ML Tasks<br>
+
 These projects closely follow the workflow used by data scientists and ML engineers in industry. Real projects rarely start with clean data and a clear question. They start with a business need, such as reducing customer churn, detecting fraud, forecasting demand, or understanding customer feedback, and the data is usually incomplete and messy. Practicing the full process, from exploration to final evaluation, has prepared me to handle that kind of uncertainty.<br>
 <br>
 One of the most valuable lessons is that the right evaluation metric depends on the business cost of mistakes. In fraud detection or medical screening, missing a true case (low recall) can be far more costly than a false alarm. In a spam filter or marketing campaign, too many false positives (low precision) can annoy customers or waste money. Knowing how to choose and explain the right metric will help me build models that actually serve the organization's goals, not just ones that score well on paper.<br>
