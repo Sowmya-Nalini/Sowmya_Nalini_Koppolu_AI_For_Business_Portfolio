@@ -3,9 +3,9 @@ Applied AI for Business Learning Portfolio – Hands-On Projects
 **Sowmya Nalini Koppolu**<br>
 
 ## Reflection<br>
-## Reflection<br>
 <br>
-### What I Learned Across All Modules<br>
+
+## What I Learned Across All Modules<br>
 This course gave me a practical, end-to-end understanding of how machine learning is used to solve business and technology problems. Before this course, I thought of machine learning mostly as picking an algorithm and running it. I now see that the algorithm is only one part of a larger process: defining the problem, collecting and preparing data, choosing how to measure success, training and comparing models, tuning them, and explaining the results to people who will act on them. Each module added a new tool to that process.<br>
 <br>
 **Project 1 – Chapter 1: Machine Learning Review**<br>
