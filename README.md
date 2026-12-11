@@ -29,7 +29,7 @@ This module introduced deep learning. I learned how artificial neurons and perce
 **Project 7 – Chapter 16: Natural Language Processing**<br>
 In the final module I applied machine learning to text, one of the most common types of business data. I learned how raw text must be cleaned, tokenized, and converted into numbers before a model can use it. I worked with ideas such as word embeddings and recurrent neural networks, which let models capture the meaning and order of words rather than treating them as isolated tokens. I also learned how NLP models are used for tasks like sentiment analysis, text classification, and text generation, and I was introduced to the attention mechanisms that power modern Transformer-based language models. This module connected the course to the generative AI tools that are now changing how businesses work.<br>
 <br>
-### Skills I Developed<br>
+## Skills I Developed<br>
 **Technical skills:**<br>
 - **Python programming for data science:** writing code in Jupyter/Google Colab notebooks with NumPy, Pandas, Scikit-Learn, TensorFlow, and Keras<br>
 - **Data exploration:** loading datasets, checking data types, summarizing statistics, finding correlations, and spotting outliers before modeling<br>
